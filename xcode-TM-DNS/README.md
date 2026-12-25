@@ -1,10 +1,10 @@
 # xcode-TM-DNS
 
-The native macOS app for [TM-DNS](https://github.com/techmore/TM-DNS), a local DNS-layer firewall. The app is a SwiftUI window and menu bar item that talk to the TM-DNS service API (default `http://127.0.0.1:8080`) to show DNS activity, hosts, block lists, audit events, and primary/secondary pairing.
+The native macOS app for [TM-DNS](../README.md), a local DNS-layer firewall. The app is a SwiftUI window and menu bar item that talk to the TM-DNS service API (default `http://127.0.0.1:8080`) to show DNS activity, hosts, block lists, audit events, and primary/secondary pairing.
 
 ## Build
 
-Open `xcode-TM-DNS.xcodeproj` in Xcode and run. The product name is `TM-DNS` and the deployment target is macOS 26.4. The app needs a running TM-DNS service to show data.
+Open `xcode-TM-DNS.xcodeproj` in Xcode and run. The product name is `TM-DNS` and the deployment target is macOS 26.4. The app needs a running TM-DNS service to show data. To build the installer with the daemon and this app together, run `scripts/build-pkg.sh` from the repository root.
 
 ## Layout
 

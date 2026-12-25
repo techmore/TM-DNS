@@ -2,6 +2,14 @@
 
 TM-DNS is a local-first DNS-layer firewall for macOS machines that run for long periods of time and serve schools or similar independent organizations. It ships as a Go DNS daemon plus a native macOS app and web dashboard for static records, realtime rule decisions, query timelines, host investigation, reports, diagnostics, and one-click security list management.
 
+## Layout
+
+| Path | What it is |
+|---|---|
+| `cmd/tmdns/`, `internal/` | Go DNS daemon, JSON API, and web dashboard |
+| `xcode-TM-DNS/` | Native macOS SwiftUI app (moved here from `techmore/xcode-TM-DNS`, with its history) |
+| `packaging/`, `scripts/` | LaunchDaemon, installer scripts, and `build-pkg.sh`, which packages the daemon and the app together |
+
 ## Product Direction
 
 - Run 24/7 on macOS with LaunchDaemon support and low CPU, memory, and disk churn.
